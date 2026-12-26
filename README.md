@@ -5,7 +5,7 @@
 ## Hi there, I'm Rain120! 👋
 
 <div align="center" style="display: flex;">
-  <a target="_blank" href="https://rain120.github.io/study-notes/">
+  <!-- <a target="_blank" href="https://rain120.github.io/study-notes/">
     <img alt="Rain120 | 笔记" width="21px" src="https://raw.githubusercontent.com/Rain120/rain120/master/assets/note.svg" />
   </a>
   
@@ -23,7 +23,7 @@
   
   <a target="_blank" href="http://weibo.com/5304058050/profile">
     <img alt="Rain120 | 微博" width="21px" src="https://raw.githubusercontent.com/Rain120/rain120/master/assets/weibo.svg" />
-  </a>
+  </a> -->
 
   <a target="_blank" href="http://github.com/rain120">
     <img alt="Rain120 | Github | Visitor" src="https://komarev.com/ghpvc/?username=rain120&style=flat-square&color=58A6FF&label=Profile+Views" />
@@ -47,7 +47,7 @@
 > 生活组成就是出门练习摄影、试图捡起篮球，以及 **折腾**。
 > 学习心得和笔记都会记录在 [study-notes](https://rain120.github.io/study-notes/) 上。
 
-### 🚀 现在 / 在做 / 想做
+<!-- ### 🚀 现在 / 在做 / 想做
 
 - 🤖 **正在 All in AI**：把日常前端开发流程接入 LLM，探索最佳实践
 - 🧠 **正在啃** 的方向：
@@ -55,7 +55,7 @@
   - 🧩 **AI Agent** —— 工具调用、上下文工程（Context Engineering）
   - 🎨 **AIGC × 前端** —— 让 AI 帮我生成 UI、写组件、做可视化
 - 💬 **欢迎来唠 AI / 前端 / 摄影**：[Open an Issue](https://github.com/Rain120/rain120/issues)
-- ⚡ **Fun fact**：现在写代码 80% 靠 AI，剩下 20% 用来跟 AI 吵架 🤣
+- ⚡ **Fun fact**：现在写代码 80% 靠 AI，剩下 20% 用来跟 AI 吵架 🤣 -->
 
 ### 📊 这些年我在 GitHub 上"摸鱼"的成绩单 🐟
 
