@@ -43,7 +43,9 @@
 
 ### 🧙‍♂️ `Whoami`
 
-> 一名从 2018 年 **北漂** 至今的 *菜鸡前端*。
+<!-- > 一名从 2018 年 **北漂** 至今的 *菜鸡前端*。 -->
+> 2018 年 **北漂** 至今。
+
 > 生活组成就是出门练习摄影、试图捡起篮球，以及 **折腾**。
 > 学习心得和笔记都会记录在 [study-notes](https://rain120.github.io/study-notes/) 上。
 
@@ -59,7 +61,7 @@
 
 ### 📊 这些年我在 GitHub 上"摸鱼"的成绩单 🐟
 
-> 别看 commit 不多，每一行都是熬夜熬出来的 ☕️
+<!-- > 别看 commit 不多，每一行都是熬夜熬出来的 ☕️ -->
 
 <div align="center" style="display: flex;">
     <img width="49%" height="180em" src="https://github-readme-stats.anuraghazra1.vercel.app/api?username=Rain120&show_icons=true" />
